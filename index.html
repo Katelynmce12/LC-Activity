@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Project Report </title>
+
+
+	<!--Creates link to image in folder for tab icon-->
+	<link rel="icon" href="butterfly.jpg">
+
+	<!--Creates link to CSS stylesheet-->
+	<link rel="stylesheet" type="text/css" href="style (1).css">
+	 <style>
+      .mbc {
+          display: flex;
+          justify-content: space-around;
+        }
+        
+      .mbc img {
+          width: 400px;
+          height: 300px;
+          border: 5px solid #5c7d9c;
+          border-radius: 10%;
+          background-color: #92b3d1;
+      }
+    </style>
+
+</head>
+<body>
+
+ <!-- Picture and title of document -->
+	<div class="header">
+		<h1>Computer Science</h1>
+		<h2>Activity Tracker</h2>
+
+		<img src="wellbeing icon2.jpg" width="10%" height="10%">
+		<p id="headerp">Leaving Certificate 2024</b></p>
+		<p>Exam number - 154089</p>
+	</div>
+
+ <!-- creating navigation bar for different headings -->
+	<div class="navbar">
+	<ul>
+		<li><a href="#section1">Video</a>	
+		<li><a href="#section2">Meeting the Brief</a>
+		<li><a href="#section3">Investigation</a>
+		<li><a href="#section4">Plan and Design</a>
+		<li><a href="#section5">Create</a>
+		<li><a href="#section6">Evaluation</a>
+		<li><a href="#section7">Reference</a>
+		<li><a href="#section8">Summary Word Count</a>
+
+	</ul>
+
+	</div>
+
+ <!-- creating different sections for information -->
+    <div class="video">
+    	<center>
+    	<h1 id="section1"><u>Video</u> </h1>
+    	<br>
+    	<video width="1000"  controls>
+		<source src="Full Edited W Microbit.mp4" type=video/mp4>
+		</video>
+		</center>
+
+	</div>
+	<hr>
+	<div class="meeting the brief" style="padding-right: 20px; padding-left: 20px;">
+		<h1 id="section2"><center><u>Meeting the Brief</u></center></h1>
+		<p id="meeting the briefp">To meet the brief and identify a situation where computer science can enhance some aspect of wellbeing I created an activity tracker featuring an emotion input to analyse the effect activity habits have on mental health. I have always struggled to find a healthy balance of academics, relaxation, and exercise in my life, negatively impacting my mental health. My hope in creating this tracker is to allow people to see and adjust their habits and enhance their wellbeing.  
+
+			<img src="MicrobitCode.png" alt="MicrobitCode" style="float:right;width:24%;height:22%; border-width: 20px; border: 5px solid #5c7d9c; border-radius: 10%; background-color: #92b3d1;"> <br>
+			<br>
+			<u>Basic Requirements:</u>
+		 <ol>
+		 	<li>My program utilises digital inputs of an embedded system using a Micro:bit’s input buttons. My Micro:bit code allows users to input the time they spent on listed activities in a day, alongside their feeling at the end of that day using these digital inputs.</li>
+		 	<li>The data received by this program is then sent to a python program which validates and sorts the data before sending to an excel.csv file where it is stored. <br></li>
+		 	<li>The program meets the final basic requirement when the graphDate function analyses the total time spent on the tracked activities and gives a recommendation based on the effect that long-term continuation would have on the user's wellbeing.</li>
+		 </ol>
+		 	<br>
+		 	<br>
+		 	<br>
+		 	<div class="mbc">
+	        <img src="mbc startup2.png" alt="Microbit code startup explanation" style="width: 450px; height: 400px;">
+	        <img src="mbc timerlist2.png" alt="Microbit code list explanation" style="width: 450px; height: 400px;">
+	        <img src="mbc final2.png" alt="Microbit code sending explanation" style="width: 450px; height: 400px;">
+    		</div>
+	</div>
+		 	<br>
+		 	<br>
+		 	<br>
+	<div class="meeting the brief" style="padding-right: 20px; padding-left: 20px;">
+				<u>Advanced Requirements:</u>
+				<img src="Graph.png" alt="Graph" style="float:right;width:24%;height:22%; border-width: 20px; border: 5px solid #5c7d9c; border-radius: 10%; background-color: #92b3d1;">
+
+				 <ol>
+				 	
+					 <li>My program meets the first advanced requirement by using python to validate the data received from the Micro:Bit and storing it in an excel.csv file, creating the data set that contains multiple descriptive features of wellbeing such as physical (basketball, walk), mental (reading), emotional (feeling), and so on . The program contains multiple ‘What if’ questions, including 1)"What if you procrastinate an assignment that you have three days to finish.", which monitors the effect of procrastination on mental health by analysing the time the user intends to spend on it on each day and informing them on the effects of this , and 2) "What if you are less confident in a skill/subject", which assesses productivity levels based on confidence levels added by the user.</li>
+					 <li>These meet the second advanced requirement as they both take in several validated parameters (variables, dictionaries, inputs, etc), with various data types (Booleans, strings, integers, etc.) The program then offers the user suggestions on changes to improve their future wellbeing in the simplest way possible.</li>
+					 <li>It meets the final advanced requirement by allowing the user to view the data being stored in the excel.csv file in a graph either by date data was added, or by all stored data (progress using the system).</li>
+				 </ol>
+	</b></p>
+	</div>
+  <!-- line divide-->
+ <hr>
+
+ 	<div class="Investigation">
+		<h1 id="section3"><center><u>Investigation</u></center></h1>
+		<img src="TrainingApps.png" alt="TrainingApps" style="float:right;width:24%;height:22%; border-width: 20px; border: 5px solid #5c7d9c; border-radius: 10%; background-color: #92b3d1;">
+		<p id="investigationp">When presented with this brief many possibilities came to my mind. As someone heavily involved in basketball, my first thought was making a program that could track progression and optimise training, but upon further consideration I realised that there is already a lot of help for enhancing training and promoting physical wellbeing. With this in mind, I decided to survey my school basketball teammates and determine what they felt was most important for their own wellbeing. The results led me to my decision to create a program that would be able to help others with an issue I have always struggled with. How to balance academics, exercise, and relaxation. Once I had made my choice on what type of program I wanted to build the next issue was how I was going to achieve my goal. Originally, I considered having the user manually input their daily activities into my program using python, but upon further deliberation realised that having someone input each activity and time manually would leave a lot of room for error, along with being a lot of work for the user. At this point I remembered another important aspect of the brief. The embedded system. Using a Micro:Bit to take in the data I was looking for was the perfect solution. I was able create a Micro:Bit code that had a pre-set list of activities on a scroll through menu. Each activity when selected then allowed the user to use another scroll through menu to select the time that the spent on the selected activity. This eliminated any chance of an error when taking in the data, minimising the needed data validation, while also providing the user with an easy to understand, visually appealing way to input their data. My program could allow users to input their daily activities and the time spent on each of those activities, alongside how they are feeling and using that data, give recommendations to the user on how they should continue. My program would then be able to display graphs consisting of the data taken from the Micro:Bit to allow the user to clearly see their activities proportionally, allowing them to clearly distinguish which activities they are spending more time on, and if that needs to change. Overall, my hope was that my program can utilise Computer Science to hopefully help the user to improve their wellbeing, both mental and physical. </b></p>
+	</div>
+
+<hr>
+
+ 	<div class="plan and design">
+		<h1 id="section4"><center><u>Plan and Design</u></center></h1>
+		<p id="plan and designp">
+			<br>My program begins in python. When the program is started, you are greeted with a menu that allows you to choose from four options.<img src="FlowChart.jpeg" alt="FlowChart" style="float:right;width:30%;height:28%; border-width: 20px; border: 5px solid #5c7d9c; border-radius: 10%; background-color: #92b3d1;">
+			<ol>
+				<li>Add more data,</li>
+				<li>View a graph of a specific dates data,</li>
+				<li>View a graph of the overall data,</li>
+				<li>Run 'What if' scenarios</li>
+			</ol> Upon the selection of option one, the user is prompted to input their day’s activities on a Micro:Bit. This Micro:Bit runs using code that I created, using a series of functions, all created from scratch, to cycle through activities, and upon their selection, cycle through a series of 30 minutes intervals from 30 minutes to two hours, before letting the user input their overall feeling for the day. Once this is complete, the data is sent through to python where it is validated, including code that if a listed activity has not been received, assumes that it has not been done and automatically assigns it 0 minutes, before sending all data to an excel.csv file that stores the data inputted through my program over a number of days in a safe, organised space that is easy to access again to retrieve any data needed. 
+			<br>
+			The second option allows the user to pick a date from the contained data and view a graph displaying this data proportionally. Fitting the theme of wellbeing for this project, I ensured that the graph consisted of colours that I find relaxing and stress reducing. The program then takes the feeling from that date and, depending on the feeling and the data which has been combined into three categories of ‘Academics’, ’Relaxation’, and ‘Exercise’, gives recommendations to the user. 
+			<br>
+			The third option allows the user to see all the stored data displayed in one graph to see which activities they are typically spending the most time on over a wider timeframe and allows them to adjust their habits as they feel is needed.
+			<br>
+			The final option allows the user to run through the two 'What if' statements needed for the advanced requirements. This has a further two options. What if you procrastinate a school project, where the program explains the effects of procrastination, and What if you’re less confident in a certain subject/skill, which gives productivity levels for confidence intervals.
+			<br>
+			  Overall, this project creates a simple way for users to determine current habits, find correlations between this and their mood, and get recommendations to improve on this for the future. <br></b></p>
+	</div>
+
+
+
+ 	<div class="create">
+ 		<hr>
+		<h1 id="section5"><center><u>Create</u></center></h1>
+		<img src="ganttChart.png" alt="Gantt Chart" style="width:70%;height: 50%;  ">
+		<p id="createp">Week 1:  I conducted research into wellbeing and common issues surrounding it. <br>I surveyed my school basketball teammates to determine what they needed help with.<br>I chose my project idea and researched its usefulness.  <br>
+<br>
+Week 2:  I began planning how I was going to build my code.<br> I started to make my Micro:Bit code and I made a function that allowed me to cycle through activities, using a count variable and many ‘if button pressed’ statements, and tested it.<br>
+<br>
+
+Week 3:  I added time options to each activity and created an empty text list variable to store all of the information.<br> I ran into issues with the length and complexity of the code along with issues restarting the loop in case the user missed an option.<br>  I researched how to create functions and utilised them both to repeat the activities list and to shorten the time code by only needing to include it once.<br>  I tested this code by running through the activity lists, selecting random times for each, and having the Micro:Bit display the data once I had scrolled through all the options.<br>
+<br>
+
+Week 4:  I wrote another, final, function to send the Micro:Bit data to a python code.<br> I wrote a code that took in the data and simplified and validated it as was needed before sending it to an exel.csv file alongside the current date to sort the data.<br>
+<br>
+Week 5:  I ran into massive issues with data drop off when trying to receive the Micro:Bit data into python and validate it.<br> I researched the errors that I was receiving in the hopes of discovering how to ammend the issue.<br> After hours of research on how to change the way python was handling the situation I decided to try and go back to the root of the issue, and checked the Micro:Bit code instead.<br>
+<br>
+
+Week 6:  I changed aspects of my Micro:Bit code to hopefully discover where I was having issues with the data, including lowering the volume of data being sent by reducing the activity names to a single letter before reassigning them their full names in thonny, but this was unsuccessful.<br> I conducted more research into Micro:Bits and issues that other people had with them, searching forums to hopefully find a solution to my issue.  <br>
+<br>
+
+Week 7:  Finally, I found someone online who mentioned that they had issues with drop off on Micro:Bit due to the speed that the data was being inputted. <br>With this in mind I added minor pauses into my functions after any selection was made.<br> This allowed the Micro:Bit to process and store the information before having to complete another action.<br> I tested this and noticed that there was less of a drop off than before, so I kept marginally increasing the pauses until the drop off was completely gone.
+<img src="ThonnyReccomendation.png" alt="Thonny Wellbeing Recommendation Code" style="float:right;width:37%;height:32%; border-width: 20px; border: 5px solid #5c7d9c; border-radius: 10%; background-color: #92b3d1;"><br> 
+<br>
+
+Week 8:  With the data now successfully sending and being validated in python, I was able to send and store that data into my excel.csv file.<br> I then began to work on my python code and decided to establish a startup menu.<br> I used a function for the menu and converted the code to receive and send the data into another function.<br> This allowed me to create the first option of the menu where the user could choose to input new data.<br> I began creating a graphing function to allow the user to display the stored data in an appealing, easy to understand pie-chart.<br> I soon realised that a pie-chart displaying the overall data is only beneficial to improve long-term routine and so began building a separate function to graph the data only from a date selected by the user. <br> <br>
+
+Week 9:  I created code to extract the feeling from that date (previously being ignored due to not having a ‘time’ assigned to it) and evaluate the activities to find the likely cause of the feeling.<br> This was an essential piece of my code as it is the aspect most related to wellbeing.<br> This is what allows the user to evaluate their patterns and work towards improving their mental and physical health by following the recommendations.<br> It assigns each activity an event number, groups them into 3 categories evaluating the sum of their times.<br> I researched the effects that activities can have on mental health if done for too long or not long enough and used this to give the user recommendations to improve their mood in future.<br> I also included recommendations based on the time they spent on overall activities and the possible effects this could have long term.<br> <br>
+
+Week 10:  I researched the effects of both Procrastination and Confidence and used it to create my two ‘What if’ scenarios in a fourth menu option.<br> <br> 
+
+Week 11: I completed my ‘What If’s’ code. I checked over my code to ensure that everything was working as it was supposed to and as efficiently as I could achieve with my knowledge.<br> <br>
+
+Week 12: I designed the website to present my project along with the video explaining my code before submitting it for grading.<br>
+Throughout all 12 weeks I worked on my report. </b></p>
+<center>
+<img src="WhiteBoxTesting.png" alt="White Box Testing log" style=";width:24%;height:22%; border-width: 20px; border: 5px solid #5c7d9c; border-radius: 10%; background-color: #92b3d1;">
+</center>
+
+	</div>
+<hr>
+	<div class="evaluate">
+		<img src="Completion img.png" alt="Completion img" style="float:right;width:24%;height:22%; border-width: 20px; border: 5px solid #5c7d9c; border-radius: 10%; background-color: #92b3d1;">
+		<h1 id="section6"><center><u>Evaluation</u></center></h1>
+		<p id="evaluatep">I am satisfied with my final project. My completed project successfully meets the brief as it applies Computer Science, through programming across both python and makecode, to enhance an aspect of health and wellbeing in someone’s life. The program that I have created helps a user to enhance their mental wellbeing by allowing them to clearly see the patterns in their routine alongside their emotions to discover trends that are likely improving or damaging how they feel each day. This, alongside the recommendations offered by my code, allows the user to optimise their time, and work towards a better overall mental wellbeing. This program also encourages that the user engages in physical activity if it determines the user is not doing enough already, leading to an improvement in their physical wellbeing also. This project meets the embedded system aspect of the brief as the original tracker that allows the user to input their daily activities is coded and presented on a Micro:Bit. This in itself enhances a person’s wellbeing by introducing routine into their daily lives, giving them peace of mind. It also meets the computer model aspect of the brief. My project contains the majority of its code on python. This computer model analyses the data, graphs it, and presents the user with insights into aspects of their own wellbeing and recommendations on how to improve it. It also includes the two ‘What If’ questions/scenarios needed. This project meets all six of the basic and advanced requirements as is mentioned and elaborated on in the ‘Meeting the Brief’ section of this report. The project met the needs of the people mentioned in the ‘Investigation’ section of this report, my basketball teammates, as it allows them to see how they are distributing their time and help them prioritise their wellbeing by using the recommendations provided.  
+
+If this project were to be enhanced to be used in the future, I believe that it could be improved by allowing the user to add any extra activities that they are doing on a given day. It could also be improved by allowing the user to select and time on a much more specific level. While it would not make sense for me to add these features to my project due to its small number of target users, these changes would be beneficial if it were to be used on a much larger scale.  
+</b></p>
+	</div>
+<hr>
+
+ 	<div class="references">
+		<h1 id="section7"><center><u>References</u></center></h1>
+		<p id="referencesp">
+				<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1470658/#:~:text=Exercise%20improves%20mental%20health%20by,self%2Desteem%20and%20cognitive%20function.">>Exercise on Mental Health</a><br>
+				<a href="https://stackoverflow.com/questions/47333227/pandas-valueerror-cannot-convert-float-nan-to-integer">>Stack Overflow</a><br>
+				<a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.964169/full">>Exercise and Academic Burnout</a><br>
+	  			<a href="https://www.w3schools.com/python/default.asp">>W3Schools</a><br>
+	  			<a href="https://www.geeksforgeeks.org/">>GeeksforGeeks/</a><br>
+ </b></p>
+	</div>
+<hr>
+
+ 	<div class="summary word count">
+		<h1 id="section8"><center><u>Summary Word Count</u></center></h1>
+		<p id="summary word countp">
+
+			<table class="center" style="background-color: #064584; text-align: center; color: floralwhite;">
+			  <tr>
+			    <th><u>Section</u></th>
+			    <th><u>Word Count</u></th>
+			    
+			  </tr>
+			  <tr>
+			    <td>Meeting the Brief </td>
+			    <td>400</td>
+			    
+			  </tr>
+			  <tr>
+			    <td>Investigation </td>
+			    <td>400</td>
+			    
+			  </tr>
+			  <tr>
+			    <td>Plan and Design</td>
+			    <td>400</td>
+			    
+			  </tr>
+			  <tr>
+			    <td>Create</td>
+			    <td>850</td>
+			    
+			  </tr>
+			  <tr>
+			    <td>Evaluation</td>
+			    <td>400</td>
+			    
+			  </tr>
+			  <tr>
+			    <td><u><b>Total:</b></u></td>
+			    <td><u><b>2500</b></u></td>
+			    
+			  </tr>
+
+			</table>
+		
+</b></p>
+	</div>
+
+
+ <!-- creating footer for bottom of website -->
+<div class="footer">
+		<a href="#top" style="text-align: right; color: floralwhite; "id="sectionp">Return to Top</b></a>
+		
+	</div>
+
+</body>
+</html>
